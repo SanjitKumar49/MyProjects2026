@@ -1,0 +1,57 @@
+{
+  "conditions": [
+    {
+      "name": "Always",
+      "expression": "true",
+      "tagColor": "INDIGO"
+    }
+  ],
+  "parameters": {
+    "ads_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Master switch for all ads",
+      "valueType": "BOOLEAN"
+    },
+    "banner_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Enable/disable Banner Ads",
+      "valueType": "BOOLEAN"
+    },
+    "interstitial_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Enable/disable Interstitial Ads",
+      "valueType": "BOOLEAN"
+    },
+    "rewarded_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Enable/disable Rewarded Ads",
+      "valueType": "BOOLEAN"
+    },
+    "interstitial_frequency": {
+      "defaultValue": {
+        "value": "1"
+      },
+      "description": "Number of successful task operations between two interstitials (0 = never)",
+      "valueType": "NUMBER"
+    },
+    "ad_load_timeout": {
+      "defaultValue": {
+        "value": "5"
+      },
+      "description": "Seconds the ad layer waits for a load before giving up",
+      "valueType": "NUMBER"
+    }
+  },
+  "version": {
+    "versionNumber": "1",
+    "updateTime": "2026-01-01T00:00:00Z"
+  }
+}
