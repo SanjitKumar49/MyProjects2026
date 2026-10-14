@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/ios/Pods/
+**/android/local.properties
+**/android/.kotlin/
+**/.env
+**/.env.*
+!**/.env.example
+**/service-account*.json
